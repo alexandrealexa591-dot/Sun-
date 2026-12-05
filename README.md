@@ -1,0 +1,2 @@
+# Sun-
+curl -L \   -X POST \   -H "Accept: application/vnd.github+json" \   -H "Authorization: Bearer &lt;YOUR-TOKEN>" \   -H "X-GitHub-Api-Version: 2026-03-10" \   https://api.github.com/app/installations/1/access_tokens \   -d '{"repositories":["Hello-World"],"permissions":{"issues":"write","contents":"read"}}'
